@@ -1,7 +1,4 @@
 var nthUglyNumber = function (n, a, b, c) {
-    const gcd = (x, y) => y === 0 ? x : gcd(y, x % y);
-    const lcm = (x, y) => (x / gcd(x, y)) * y;
-
     const ab = lcm(a, b);
     const ac = lcm(a, c);
     const bc = lcm(b, c);
@@ -9,12 +6,12 @@ var nthUglyNumber = function (n, a, b, c) {
 
     const count = (num) => {
         return Math.floor(num / a)
-             + Math.floor(num / b)
-             + Math.floor(num / c)
-             - Math.floor(num / ab)
-             - Math.floor(num / ac)
-             - Math.floor(num / bc)
-             + Math.floor(num / abc);
+            + Math.floor(num / b)
+            + Math.floor(num / c)
+            - Math.floor(num / ab)
+            - Math.floor(num / ac)
+            - Math.floor(num / bc)
+            + Math.floor(num / abc);
     };
 
     let min = 1;
@@ -31,4 +28,13 @@ var nthUglyNumber = function (n, a, b, c) {
     }
 
     return min;
+
+    function gcd(x, y) {
+        if (y === 0) return x;
+        return gcd(y, x % y);
+    };
+
+    function lcm(x, y) {
+        return (x * y) / gcd(x, y);
+    };
 };
