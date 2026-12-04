@@ -2,25 +2,24 @@
  * @param {number[]} height
  * @return {number}
  */
-var maxArea = function(height) {
-    const n = height.length
+var maxArea = function (height) {
+    const n = height.length;
 
-    let left = 0
-    let right = n-1
+    let left = 0;
+    let right = n - 1;
 
-    let max = -Infinity
+    let ans = 0;
 
-    while(right>left){
-        const width = right-left
-        const len = Math.min(height[left],height[right])
-        max = Math.max(max,width*len)
-        
-        if(height[right]>height[left]){
-            left++
-        } else{
+    while (right > left) {
+        const h = Math.min(height[left], height[right]);
+        ans = Math.max(ans, h * (right - left));
+
+        if (height[left] > h) {
             right--
+        } else {
+            left++
         }
     }
 
-    return max
+    return ans;
 };
