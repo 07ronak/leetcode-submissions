@@ -2,16 +2,14 @@
  * @param {number[]} prices
  * @return {number}
  */
-var maxProfit = function(prices) {
-    let minBuy = prices[0]
-    const n = prices.length
-    let max = 0
+var maxProfit = function (prices) {
+    let min = prices[0];
+    let ans = 0;
 
-    for(let i=1; i<n; i++){
-        let val = prices[i]
-        max = Math.max(max, val-minBuy)
-        minBuy = Math.min(minBuy, val)
+    for (const p of prices) {
+        min = Math.min(min, p)
+        ans = Math.max(ans, p - min)
     }
 
-    return max
+    return ans;
 };
