@@ -1,56 +1,51 @@
-/**
- * @param {string} s
- * @param {string} t
- * @return {string}
- */
 var minWindow = function (s, t) {
-    const n = s.length
-    const m = t.length
+    const n = s.length;
 
-    if (m > n) return ""
+    if (t.length > n || t.length === 0) return "";
 
-    const tmap = new Map()
+    const tmap = new Map();
+
     for (const c of t) {
-        tmap.set(c, (tmap.get(c) || 0) + 1)
+        tmap.set(c, (tmap.get(c) || 0) + 1);
     }
 
-    const k = tmap.size
+    const req = tmap.size;
+    let matched = 0;
 
-    let start = 0
-    let len = Infinity
+    let ans = Infinity;
+    let start = 0;
+    let left = 0;
 
-    let left = 0
-    let count = 0
-    const smap = new Map()
+    const smap = new Map();
 
     for (let right = 0; right < n; right++) {
-        const char = s[right]
+        const c = s[right];
 
-        //add the current element
-        smap.set(char, (smap.get(char) || 0) + 1)
+        if (tmap.has(c)) {
+            smap.set(c, (smap.get(c) || 0) + 1);
 
-        if (tmap.has(char) && smap.get(char) === tmap.get(char)) {
-            count++
+            if (tmap.get(c) === smap.get(c)) {
+                matched++;
+            }
         }
 
-        while (count === k) {
-            if (right - left + 1 < len) {
-                len = right - left + 1
-                start = left
+        while (matched === req) {
+            if (right - left + 1 < ans) {
+                ans = right - left + 1;
+                start = left;
             }
 
-            const leftChar = s[left++]
-            smap.set(leftChar, smap.get(leftChar) - 1)
+            const char = s[left++];
 
-            if (tmap.has(leftChar) && smap.get(leftChar) < tmap.get(leftChar)) {
-                count--
+            if (tmap.has(char)) {
+                if (smap.get(char) === tmap.get(char)) {
+                    matched--;
+                }
+
+                smap.set(char, smap.get(char) - 1);
             }
         }
     }
 
-    if (len === Infinity) {
-        return ""
-    }
-
-    return s.slice(start, start+len)
+    return ans === Infinity ? "" : s.substring(start, start + ans);
 };
