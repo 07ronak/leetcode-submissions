@@ -3,20 +3,20 @@
  * @return {number}
  */
 var findMin = function (nums) {
-    const n = nums.length
+    const n = nums.length;
 
-    let l = 0
-    let r = n - 1
+    let left = 0
+    let right = n - 1;
 
-    while (r > l) {
-        const mid = Math.floor((l + r) / 2)
+    while (right > left) {
+        const mid = Math.floor((left + right) / 2)
 
-        if(nums[mid] > nums[r]){
-            l = mid + 1
+        if (nums[right] < nums[mid]) {
+            left = mid + 1
         } else {
-            r = mid
+            right = mid
         }
     }
-    
-    return nums[l]
+
+    return nums[left]
 };
