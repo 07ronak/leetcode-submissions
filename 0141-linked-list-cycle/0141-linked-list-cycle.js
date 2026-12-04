@@ -10,15 +10,19 @@
  * @param {ListNode} head
  * @return {boolean}
  */
-var hasCycle = function(head) {
+var hasCycle = function (head) {
+    if (!head) return false
+    
     let fast = head
     let slow = head
 
-    while(fast && fast.next){
-        slow = slow.next
+    while (fast.next && fast.next.next) {
         fast = fast.next.next
+        slow = slow.next
 
-        if(fast===slow) return true
+        if (slow === fast) {
+            return true
+        }
     }
 
     return false
