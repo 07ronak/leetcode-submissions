@@ -3,23 +3,23 @@
  * @return {number}
  */
 var longestConsecutive = function (nums) {
-    let max = 0
-    const set = new Set(nums)
+    const set = new Set(nums);
+    let ans = 0;
 
-    for (let num of set) {
+    for (const num of set) {
         if (set.has(num - 1)) {
-            continue
+            continue;
         }
+        let streak = 1;
+        let curr = num;
 
-        let curr = 1
-        //now we are the least number
-        while (set.has(num + 1)) {
+        while (set.has(curr + 1)) {
             curr++
-            num++
+            streak++
         }
 
-        max = Math.max(max, curr)
+        ans = Math.max(ans,streak);
     }
 
-    return max
+    return ans;
 };
