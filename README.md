@@ -1478,4 +1478,8 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/07ronak/leetcode-submissions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/07ronak/leetcode-submissions/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
