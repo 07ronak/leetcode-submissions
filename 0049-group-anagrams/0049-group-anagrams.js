@@ -3,10 +3,10 @@
  * @return {string[][]}
  */
 var groupAnagrams = function (strs) {
-    const map = new Map()
+    const map = new Map();
 
     for (const str of strs) {
-        const sorted = str.split("").sort().join("")
+        const sorted = str.split("").sort().join("");
 
         if (!map.has(sorted)) {
             map.set(sorted, [])
