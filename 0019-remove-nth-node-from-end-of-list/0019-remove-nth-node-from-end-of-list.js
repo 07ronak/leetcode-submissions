@@ -10,23 +10,24 @@
  * @param {number} n
  * @return {ListNode}
  */
-var removeNthFromEnd = function(head, n) {
-    let dummy = new ListNode(0,head)
-    let fast = head
+var removeNthFromEnd = function (head, n) {
+    const dummy = new ListNode(0);
+    dummy.next = head
+    let fast = head;
 
-    while(n){
-        fast = fast.next
-        n--
+    while (n) {
+        fast = fast.next;
+        n--;
     }
 
-    let slow = dummy
+    let slow = dummy;
 
     while(fast){
-        slow = slow.next
-        fast = fast.next
+        slow = slow.next;
+        fast = fast.next;
     }
-    
-    slow.next = slow.next.next
 
-    return dummy.next
+    slow.next = slow.next.next;
+
+    return dummy.next;
 };
