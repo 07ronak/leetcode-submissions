@@ -18,8 +18,10 @@ var arrayChange = function (nums, operations) {
             map.set(b, idx)
         }
     }
-    const arr = Array.from(map.entries())
-    arr.sort((a, b) => a[1] - b[1]);
 
-    return Array.from(arr.map((a) => a[0]));
+    for (const [a, b] of map) {
+        nums[b] = a
+    }
+
+    return nums
 };
