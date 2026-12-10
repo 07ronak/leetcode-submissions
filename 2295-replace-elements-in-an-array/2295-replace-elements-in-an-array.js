@@ -15,12 +15,9 @@ var arrayChange = function (nums, operations) {
         if (map.has(a)) {
             const idx = map.get(a);
             map.delete(a);
-            map.set(b, idx)
+            map.set(b, idx);
+            nums[idx] = b;
         }
-    }
-
-    for (const [a, b] of map) {
-        nums[b] = a
     }
 
     return nums
