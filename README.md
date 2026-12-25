@@ -546,6 +546,7 @@
 | [0069-sqrtx](https://github.com/07ronak/leetcode-submissions/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/07ronak/leetcode-submissions/tree/master/0189-rotate-array) |
 | [0279-perfect-squares](https://github.com/07ronak/leetcode-submissions/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/07ronak/leetcode-submissions/tree/master/0319-bulb-switcher) |
 | [0396-rotate-function](https://github.com/07ronak/leetcode-submissions/tree/master/0396-rotate-function) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/07ronak/leetcode-submissions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/07ronak/leetcode-submissions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -1523,4 +1524,8 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/07ronak/leetcode-submissions/tree/master/2097-valid-arrangement-of-pairs) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/07ronak/leetcode-submissions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
