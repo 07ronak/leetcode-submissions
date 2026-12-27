@@ -538,6 +538,7 @@
 | [3612-process-string-with-special-operations-i](https://github.com/07ronak/leetcode-submissions/tree/master/3612-process-string-with-special-operations-i) |
 | [3614-process-string-with-special-operations-ii](https://github.com/07ronak/leetcode-submissions/tree/master/3614-process-string-with-special-operations-ii) |
 | [3838-weighted-word-mapping](https://github.com/07ronak/leetcode-submissions/tree/master/3838-weighted-word-mapping) |
+| [3894-traffic-signal-color](https://github.com/07ronak/leetcode-submissions/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -611,6 +612,7 @@
 | [3875-construct-uniform-parity-array-i](https://github.com/07ronak/leetcode-submissions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/07ronak/leetcode-submissions/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/07ronak/leetcode-submissions/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/07ronak/leetcode-submissions/tree/master/3894-traffic-signal-color) |
 | [4021-minimum-operations-to-make-a-rotated-palindrome-i](https://github.com/07ronak/leetcode-submissions/tree/master/4021-minimum-operations-to-make-a-rotated-palindrome-i) |
 ## Matrix
 |  |
@@ -832,6 +834,7 @@
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/07ronak/leetcode-submissions/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3838-weighted-word-mapping](https://github.com/07ronak/leetcode-submissions/tree/master/3838-weighted-word-mapping) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/07ronak/leetcode-submissions/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/07ronak/leetcode-submissions/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/07ronak/leetcode-submissions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/07ronak/leetcode-submissions/tree/master/3983-subsequence-after-one-replacement) |
 | [4021-minimum-operations-to-make-a-rotated-palindrome-i](https://github.com/07ronak/leetcode-submissions/tree/master/4021-minimum-operations-to-make-a-rotated-palindrome-i) |
